@@ -11,6 +11,8 @@
 - `minagent/core.py`：纯净的 Agent 核心编排循环（`CodingAgent`）。
 - `minagent/cli.py` & `agent.py`：CLI 参数解析与交互式 REPL。
 
+更详细的架构说明、模块职责与 **Agent Loop（双层循环）** 原理见：[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
+
 ## 快速开始
 
 ### 交互式运行
